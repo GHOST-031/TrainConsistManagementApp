@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 import java.util.HashSet;
+import java.util.LinkedList;
 import java.util.List;
 import java.util.Set;
 
@@ -35,5 +36,20 @@ public class TrainConsistManagementApp {
         bogieIds.add("BG102");
 
         System.out.println("Unique bogie IDs: " + bogieIds);
+
+        LinkedList<String> orderedConsist = new LinkedList<>();
+
+        orderedConsist.add("Engine");
+        orderedConsist.add("Sleeper");
+        orderedConsist.add("AC");
+        orderedConsist.add("Cargo");
+        orderedConsist.add("Guard");
+
+        orderedConsist.add(2, "Pantry Car");
+
+        orderedConsist.removeFirst();
+        orderedConsist.removeLast();
+
+        System.out.println("Final ordered train consist: " + orderedConsist);
     }
 }
